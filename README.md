@@ -10,6 +10,7 @@
 
 ## About
 
+<<<<<<< HEAD
 I am a B.Tech Computer Science and Engineering (AI & ML) student working towards a career as a Machine Learning Engineer. I learn by building: preparing data, training and comparing models, and putting them behind an app people can use.
 
 | | |
@@ -17,6 +18,9 @@ I am a B.Tech Computer Science and Engineering (AI & ML) student working towards
 | **Learning now** | ML mathematics and algorithms, Deep Learning with PyTorch, Computer Vision, FastAPI and backend development |
 | **Interested in** | Machine Learning, AI, Deep Learning, Computer Vision, Python, Backend, Model Deployment |
 | **Used in projects** | Python, Pandas, NumPy, scikit-learn, FastAPI, Streamlit, C/C++, Jupyter |
+=======
+<img src="./assets/about.svg" width="100%" alt="About me: B.Tech CSE (AI and ML) student working towards Machine Learning Engineer. Learning ML mathematics, PyTorch, Computer Vision and FastAPI. Projects use Python, Pandas, NumPy, scikit-learn, FastAPI, Streamlit, C/C++ and Jupyter.">
+>>>>>>> 6475e4f (Add about Section)
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
