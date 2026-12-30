@@ -16,7 +16,7 @@ I am a B.Tech Computer Science and Engineering (AI & ML) student working towards
 |---|---|
 | **Learning now** | ML mathematics and algorithms, Deep Learning with PyTorch, Computer Vision, FastAPI and backend development |
 | **Interested in** | Machine Learning, AI, Deep Learning, Computer Vision, Python, Backend, Model Deployment |
-| **Used in projects** | Python, Pandas, NumPy, scikit-learn, FastAPI, Streamlit, HTML, CSS, JavaScript, Jupyter |
+| **Used in projects** | Python, Pandas, NumPy, scikit-learn, FastAPI, Streamlit, C/C++, Jupyter |
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
